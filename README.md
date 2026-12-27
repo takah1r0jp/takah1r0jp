@@ -1,19 +1,32 @@
-## Hi there 👋
+# Hi, I'm Takahiro Tsurumaki 👋
 
-takah1r0です。  
+I'm interested in computer vision, multimodal AI, and software engineering.
 
-研究では「VLMの視覚検証能力の分析」をしています。
+## About Me
 
----
+- 🔬 Research at RIKEN
+- 💻 Software Engineering Intern at ONE CAREER
+- 🎓 Master's degree in Information Sciences, Tohoku University
 
-### 🚀 Tools & Tech
-- **Backend:** Ruby, Rails, Python, FastAPI  
-- **Frontend:** Next.js, TypeScript, Tailwind CSS  
-- **Infra / Deployment:** AWS, GCP, Railway, Vercel  
+## Research Interests
 
----
+- Computer Vision
+- Vision-Language Models (VLMs)
+- Visual Reasoning
+- Logical Anomaly Detection
 
-### 📝 A bit about me
-- 🗻 アイコン「今年登った富士山で見た日の出」  
-- ⚾️ 野球歴 15 年
-- 🏍️ 125cc のスクーター愛用
+My current research focuses on understanding how multimodal large language models solve complex visual tasks through fundamental visual operations.
+
+## Tools & Technologies
+
+- **Machine Learning:** Python, PyTorch
+- **Backend:** Ruby, Ruby on Rails, FastAPI
+- **Frontend:** Next.js, TypeScript, Tailwind CSS
+- **Infrastructure:** AWS, GCP, Railway, Vercel
+
+## Beyond Work
+
+- 📚 Reading
+- ⚾ Baseball — 15 years of experience
+- 🏂 Snowboarding
+- 🗻 My profile picture is a sunrise I captured from Mt. Fuji.
